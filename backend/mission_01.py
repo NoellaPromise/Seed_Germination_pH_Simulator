@@ -35,7 +35,16 @@
 # foundation of your entire simulator is in place.
 # ───────────────────────────────────────────────────────
 def classify_ph(ph):
-    # YOUR CODE HERE ↓
+    if ph < 6.0:
+        return "acidic"
+    elif ph <= 7.5:
+        return "neutral"
+    else:
+        return "alkaline"
+    
+
+    
+
     pass
 
 
@@ -63,7 +72,15 @@ def classify_ph(ph):
 # it actually gives useful scientific advice.
 # ───────────────────────────────────────────────────────
 def predict_growth(ph):
-    # YOUR CODE HERE ↓
+    if ph < 6.0 <= ph <= 7.5:
+        return "The seed will germinate well! 🌱 pH is in the optimal range."
+    elif (4.0 <= ph < 6.0) or (7.5 < ph <= 9.0):
+        return "The seed may struggle. 🟡 Water is too acidic."
+    else:
+        return "The seed will likely fail. 🔴 This pH is too extreme." 
+
+
+        
     pass
 
 
@@ -92,7 +109,67 @@ print("🌱 Seed Germination pH Simulator")
 print("=" * 35)
 
 # Replace this fixed value with your input() code:
-ph = 6.5
+while True:
+    try:
+        ph = float(input("Enter pH value (0-14): "))
+        break  
+    except ValueError:
+        print("That's not a number! Please type something like 6.5")
+
+print("🌱 Seed Germination pH Simulator")
+print("=" * 35)
+
+# Get pH from user (keep asking until valid)
+while True:
+    try:
+        ph = float(input("Enter pH value (0-14): "))
+        break  # Got a number! Exit the loop
+    except ValueError:
+        print("That's not a number! Please type something like 6.5")
+
+print("🌱 Seed Germination pH Simulator")
+print("=" * 35)
+
+# Get pH from user (keep asking until valid)
+while True:
+    try:
+        ph = float(input("Enter pH value (0-14): "))
+        break  # Got a number! Exit the loop
+    except ValueError:
+        print("That's not a number! Please type something like 6.5")
+
+print("🌱 Seed Germination pH Simulator")
+print("=" * 35)
+
+# Get pH from user (keep asking until valid)
+while True:
+    try:
+        ph = float(input("Enter pH value (0-14): "))
+        break  # Got a number! Exit the loop
+    except ValueError:
+        print("That's not a number! Please type something like 6.5")
+
+print("🌱 Seed Germination pH Simulator")
+print("=" * 35)
+
+# Get pH from user (keep asking until valid)
+while True:
+    try:
+        ph = float(input("Enter pH value (0-14): "))
+        break  # Got a number! Exit the loop
+    except ValueError:
+        print("That's not a number! Please type something like 6.5")
+
+print("🌱 Seed Germination pH Simulator")
+print("=" * 35)
+
+# Get pH from user (keep asking until valid)
+while True:
+    try:
+        ph = float(input("Enter pH value (0-14): "))
+        break  # Got a number! Exit the loop
+    except ValueError:
+        print("That's not a number! Please type something like 6.5")
 
 # Call your functions and print the results
 water_type = classify_ph(ph)
@@ -101,6 +178,7 @@ prediction = predict_growth(ph)
 print(f"pH entered  : {ph}")
 print(f"Water type  : {water_type}")
 print(f"Prediction  : {prediction}")
+
 
 
 # ════════════════════════════════════════════════════
