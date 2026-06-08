@@ -72,16 +72,12 @@ def classify_ph(ph):
 # it actually gives useful scientific advice.
 # ───────────────────────────────────────────────────────
 def predict_growth(ph):
-    if ph < 5.0:
-        return "The seed will likely fail. 🔴 This pH is too acidic and extreme for germination."
-    elif ph < 6.0:
-        return "The seed may struggle. 🟡 Water is too acidic for optimal growth."
-    elif ph < 7.5:
+    if ph < 6.0 <= ph <= 7.5:
         return "The seed will germinate well! 🌱 pH is in the optimal range."
-    elif ph <= 8.5:
-        return "The seed may struggle. 🟡 Water is too alkaline for optimal growth."
+    elif (4.0 <= ph < 6.0) or (7.5 < ph <= 9.0):
+        return "The seed may struggle. 🟡 Water is too acidic."
     else:
-        return "The seed will likely fail. 🔴 This pH is too alkaline and extreme for germination."
+        return "The seed will likely fail. 🔴 This pH is too extreme." 
 
 
         
