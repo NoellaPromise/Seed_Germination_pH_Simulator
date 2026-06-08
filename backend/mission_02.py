@@ -91,8 +91,13 @@ def will_germinate(ph):
 # experiment log.
 # ───────────────────────────────────────────────────────
 def health_status(ph):
-    # YOUR CODE HERE ↓
-    pass
+    if 6.0 <= ph <= 7.0:
+        return "Healthy 🟢"
+    elif 5.5 <= ph < 6.0 or 7.0 < ph <= 8.0:
+        return "Struggling 🟡"
+    else:
+        return "Failed 🔴"
+
 
 
 # ── Test all three functions ──────────────────────────
