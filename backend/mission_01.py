@@ -1,3 +1,4 @@
+git checkout -b mission-01-Davina
 # ═══════════════════════════════════════════════════════
 # MISSION 01 — What's Your Water?
 # Branch: mission-01-yourname
@@ -35,8 +36,13 @@
 # foundation of your entire simulator is in place.
 # ───────────────────────────────────────────────────────
 def classify_ph(ph):
-    # YOUR CODE HERE ↓
-    pass
+    if ph < 6.0:
+        return "acidic"
+    elif 6.0 <= ph <= 7.5:
+        return "neutral"
+    else:
+        return "alkaline"
+
 
 
 # ───────────────────────────────────────────────────────
@@ -63,8 +69,13 @@ def classify_ph(ph):
 # it actually gives useful scientific advice.
 # ───────────────────────────────────────────────────────
 def predict_growth(ph):
-    # YOUR CODE HERE ↓
-    pass
+    if ph < 6.0:
+        return "The seed may struggle. 🟡 Water is too acidic."
+    elif 6.0 <= ph <= 7.5:
+        return "The seed will germinate well! 🌱 pH is in the optimal range."
+    else:
+        return "The seed will likely fail. 🔴 This pH is too extreme."
+
 
 
 # ───────────────────────────────────────────────────────

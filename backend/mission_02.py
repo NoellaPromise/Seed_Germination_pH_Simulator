@@ -36,8 +36,8 @@
 # decision about whether an experiment will work.
 # ───────────────────────────────────────────────────────
 def will_germinate(ph):
-    # YOUR CODE HERE ↓
-    pass
+    return 5.5 <= ph <= 7.5
+
 
 
 # ───────────────────────────────────────────────────────
@@ -60,9 +60,16 @@ def will_germinate(ph):
 # AFTER THIS TODO: Your simulation knows exactly how fast
 # the plant grows at any pH — day by day.
 # ───────────────────────────────────────────────────────
-def daily_growth_rate(ph):
-    # YOUR CODE HERE ↓
-    pass
+  def daily_growth_rate(ph):
+    if 6.0 <= ph <= 7.0:
+        return 1.2   # optimal growth
+    elif 5.5 <= ph < 6.0:
+        return 0.7   # slightly acidic
+    elif 7.0 < ph <= 8.0:
+        return 0.5   # slightly alkaline
+    else:
+        return 0.0   # too extreme, no growth
+
 
 
 # ───────────────────────────────────────────────────────
